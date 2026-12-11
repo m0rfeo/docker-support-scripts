@@ -1,15 +1,11 @@
 # Docker Support Scripts
 
-## Content
+This repository contains a collection of Bash scripts I wrote to manage servers running Docker containers. They automate common routine tasks and include an interactive menu that makes Docker easier to use for people with little experience.
 
-This repository contains some bash scripts that I created and that were useful to manage servers with docker containers, as well as speed up and automate some routine tasks and create an interactive menu to facilitate the interaction with Docker for people without much experience.
+- **check-container-status**: Checks that the expected number of containers are connected to a given Docker network and sends an email alert if the count doesn't match.
 
-Scripts:
+- **docker-install-centos7**: Installs Docker on CentOS 7 and adds the user to the `docker` group.
 
-- check-container-status: This script check connectivity of expected Docker network for a defined number of containers and send email if the numbers of containers up are not the expected.
+- **easy-docker**: Makes working with Docker easier and faster. It speeds up routine tasks such as listing or removing all Docker resources, and provides an interactive terminal menu. It can run in command mode or in interactive mode.
 
-- docker-install-centos7: This script install docker and add user to docker group on Centos7.
-
-- easy-docker: Script to interact with Docker easier and faster, this script speed up some routines as list all the docker content or delete all the docker content, also makes it easier to interact with docker thanks to its terminal interface. This script support command and interface mode.
-
-- tar-backup: This script create backup from work directory to backup directory, also you can backup specific elements. Additionally this script rotate the backups files on backup directory with frequency specified and send this backups to email.
+- **tar-backup**: Creates `tar` backups of a working directory, or of selected items, into a backup directory. It rotates old backups at a configurable frequency and can send the backups by email.
